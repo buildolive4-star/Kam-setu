@@ -1,0 +1,6 @@
+{
+  "name": "KaamSetu",
+  "description": "Find nearby verified jobs across India, connect directly with HR recruiters, build your resume, and track applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
